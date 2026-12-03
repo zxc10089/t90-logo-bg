@@ -8,7 +8,7 @@
 - 补丁只往固件尾部追加 2 KiB 自己的代码，再用 `BL` 把若干绘制调用点引过去
 - 提供 4 档亮度，刷完可在 `0x0801EFFE` 的开关字节切换（见下）
 
-![实机效果：SET 页，Logo 压暗 50% 作背景](docs/screenshot-set.jpg)
+![实机效果：SET 主界面，Logo 压暗 50% 作背景](docs/screenshot-set.jpg)
 
 > 本仓库**不包含**厂商固件。请自备 ATK-T90 官方升级包
 > （`firmware_t90.atk`，104,461 B，md5 `c1aab469f64548202739490d37a716ec`）。

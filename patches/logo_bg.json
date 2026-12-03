@@ -1,0 +1,257 @@
+{
+ "tag": "1.0.0",
+ "source_md5": "c1aab469f64548202739490d37a716ec",
+ "result_md5": "c4b8a2fc21bfebf592e74326415278cc",
+ "payload_len": 104448,
+ "append": {
+  "offset": 104448,
+  "addr": "0x0801E800",
+  "length": 2048,
+  "file": "logo_bg_page.bin",
+  "flag_offset": 2046,
+  "mode": 2,
+  "sha256": "501a5bb7bf1974d4a5fcd9e050b46ce5c9a5d36e4ab9a3bbf90fc10b43623c39"
+ },
+ "sites": [
+  {
+   "addr": "0x0800CD26",
+   "orig": "04",
+   "new": "11"
+  },
+  {
+   "addr": "0x0800CD28",
+   "orig": "a9",
+   "new": "6b"
+  },
+  {
+   "addr": "0x0800CD7A",
+   "orig": "04",
+   "new": "11"
+  },
+  {
+   "addr": "0x0800CD7C",
+   "orig": "7f",
+   "new": "41"
+  },
+  {
+   "addr": "0x08010EDA",
+   "orig": "00",
+   "new": "0d"
+  },
+  {
+   "addr": "0x08010EDD",
+   "orig": "fc",
+   "new": "fd"
+  },
+  {
+   "addr": "0x08010EFA",
+   "orig": "00",
+   "new": "0d"
+  },
+  {
+   "addr": "0x08010EFD",
+   "orig": "fc",
+   "new": "fd"
+  },
+  {
+   "addr": "0x08010F26",
+   "orig": "00",
+   "new": "0d"
+  },
+  {
+   "addr": "0x08010F29",
+   "orig": "fc",
+   "new": "fd"
+  },
+  {
+   "addr": "0x08011612",
+   "orig": "f8f711fa",
+   "new": "0df0eff9"
+  },
+  {
+   "addr": "0x0801173A",
+   "orig": "f8f77d",
+   "new": "0df045"
+  },
+  {
+   "addr": "0x0801182B",
+   "orig": "9b00",
+   "new": "9a01"
+  },
+  {
+   "addr": "0x0801182E",
+   "orig": "119b1a46",
+   "new": "0df0d1f8"
+  },
+  {
+   "addr": "0x08011E58",
+   "orig": "fff710fd",
+   "new": "0cf0d2fc"
+  },
+  {
+   "addr": "0x08011E7C",
+   "orig": "fff7fe",
+   "new": "0cf0c0"
+  },
+  {
+   "addr": "0x0801476E",
+   "orig": "fdf785",
+   "new": "0af047"
+  },
+  {
+   "addr": "0x080149B2",
+   "orig": "fcf763",
+   "new": "09f025"
+  },
+  {
+   "addr": "0x08014D1C",
+   "orig": "fcf7ae",
+   "new": "09f070"
+  },
+  {
+   "addr": "0x08014EAA",
+   "orig": "fcf7e7",
+   "new": "09f0a9"
+  },
+  {
+   "addr": "0x08015152",
+   "orig": "fcf793",
+   "new": "09f055"
+  },
+  {
+   "addr": "0x080151FC",
+   "orig": "fcf73e",
+   "new": "09f000"
+  },
+  {
+   "addr": "0x080152DE",
+   "orig": "fcf7cd",
+   "new": "09f08f"
+  },
+  {
+   "addr": "0x080152F0",
+   "orig": "fcf7",
+   "new": "09f0"
+  },
+  {
+   "addr": "0x080152F3",
+   "orig": "fa",
+   "new": "fb"
+  },
+  {
+   "addr": "0x080156DE",
+   "orig": "fcf7cd",
+   "new": "09f08f"
+  },
+  {
+   "addr": "0x0801586C",
+   "orig": "fcf706f8",
+   "new": "08f0c8ff"
+  },
+  {
+   "addr": "0x0801587E",
+   "orig": "fbf7",
+   "new": "09f0"
+  },
+  {
+   "addr": "0x08015881",
+   "orig": "ff",
+   "new": "f8"
+  },
+  {
+   "addr": "0x08015986",
+   "orig": "40f2dc",
+   "new": "4ff663"
+  },
+  {
+   "addr": "0x0801598C",
+   "orig": "fbf799",
+   "new": "09f034"
+  },
+  {
+   "addr": "0x080159C2",
+   "orig": "fbf79bff",
+   "new": "09f0a9f9"
+  },
+  {
+   "addr": "0x08015BE0",
+   "orig": "fbf74c",
+   "new": "08f00e"
+  },
+  {
+   "addr": "0x08015F06",
+   "orig": "fbf7b9",
+   "new": "08f07b"
+  },
+  {
+   "addr": "0x08015F86",
+   "orig": "fbf779",
+   "new": "08f03b"
+  },
+  {
+   "addr": "0x080161DC",
+   "orig": "fbf786f9",
+   "new": "08f07afc"
+  },
+  {
+   "addr": "0x0801626E",
+   "orig": "fbf73df9",
+   "new": "08f031fc"
+  },
+  {
+   "addr": "0x080163BC",
+   "orig": "fbf75e",
+   "new": "08f020"
+  },
+  {
+   "addr": "0x080163CE",
+   "orig": "fbf7",
+   "new": "08f0"
+  },
+  {
+   "addr": "0x080163D1",
+   "orig": "fa",
+   "new": "fb"
+  },
+  {
+   "addr": "0x080164AE",
+   "orig": "40f2dc",
+   "new": "4ff663"
+  },
+  {
+   "addr": "0x080164B4",
+   "orig": "faf705fd",
+   "new": "08f0a0fc"
+  },
+  {
+   "addr": "0x080164EA",
+   "orig": "fbf707fa",
+   "new": "08f015fc"
+  },
+  {
+   "addr": "0x08016702",
+   "orig": "fbf7bb",
+   "new": "08f07d"
+  },
+  {
+   "addr": "0x08016714",
+   "orig": "fbf7",
+   "new": "08f0"
+  },
+  {
+   "addr": "0x08016717",
+   "orig": "f8",
+   "new": "f9"
+  },
+  {
+   "addr": "0x08016860",
+   "orig": "fbf70cf8",
+   "new": "07f0ceff"
+  },
+  {
+   "addr": "0x08016CD2",
+   "orig": "faf7d3",
+   "new": "07f095"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.atk binary
+*.bin binary
+*.ps1 text eol=crlf
+*.s text eol=lf
+*.ld text eol=lf

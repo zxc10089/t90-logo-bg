@@ -1,0 +1,25 @@
+# 厂商固件：不入库
+*.atk
+*.bin
+!patches/*_page.bin
+!patches/*.json
+# 本仓库自带的改造包（基于官方固件打补丁的产物）
+!dist/*.atk
+
+# 反汇编/反编译与本地产物
+dump/
+build/
+_tmp/
+_tmp2/
+out/
+*.o
+*.elf
+*.map
+*.log
+
+# 工具链
+_tc/
+
+# 系统
+.DS_Store
+Thumbs.db

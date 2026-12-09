@@ -10,9 +10,9 @@
 脚本会：
   1. 校验官方固件的 md5 是否与补丁集记录的一致（不一致直接拒绝）；
   2. 逐条校验站点原字节，再写入新字节；
-  3. 追加钩子页并把开关字节写成 --mode；
+  3. 追加补丁页并把开关字节写成 --mode；
   4. 更新 13 字节头里的 payload 长度；
-  5. 输出文件，并核对 md5 与补丁集记录的结果一致。
+  5. 输出文件，并打印 md5（与补丁集记录的 result_md5 对比即可）。
 """
 import argparse
 import hashlib
@@ -21,7 +21,6 @@ import pathlib
 import struct
 
 BASE = 0x08005000
-FLAG_OFF = 0x7FE
 
 
 def md5(b):
@@ -54,11 +53,13 @@ def main():
             raise SystemExit("站点 %s 原字节不符，固件版本不对？" % s["addr"])
         payload[off:off + len(new)] = new
 
-    page_path = pathlib.Path(args.patch).parent / doc["append"]["file"]
+    app = doc["append"]
+    page_path = pathlib.Path(args.patch).parent / app["file"]
     page = bytearray(page_path.read_bytes())
-    assert len(page) == doc["append"]["length"]
-    assert page[FLAG_OFF] == 0, "补丁页的开关字节应为 0（未设置）"
-    page[FLAG_OFF] = args.mode
+    assert len(page) == app["length"], "补丁页长度与补丁集记录不符"
+    flag = app["flag_offset"]
+    assert page[flag] == 0, "补丁页的开关字节应为 0（未设置）"
+    page[flag] = args.mode
     payload += page
 
     header[5] = len(payload)

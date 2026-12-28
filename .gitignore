@@ -3,6 +3,7 @@
 *.bin
 !patches/*_page.bin
 !patches/*.json
+!src/hook_settings/*.bin
 # 本仓库自带的改造包（基于官方固件打补丁的产物）
 !dist/*.atk
 
